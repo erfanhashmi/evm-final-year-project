@@ -1,0 +1,56 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-darkBg text-gray-100 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #030014 0%, #0a0a2e 50%, #030014 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Orbitron', 'Poppins', system-ui, -apple-system, sans-serif;
+    @apply font-semibold;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-glass backdrop-blur-xl border border-glassBorder rounded-2xl;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  }
+  
+  .neon-text {
+    text-shadow: 0 0 10px rgba(0, 183, 255, 0.8),
+                 0 0 20px rgba(0, 183, 255, 0.6),
+                 0 0 30px rgba(0, 183, 255, 0.4);
+  }
+  
+  .neon-border {
+    border: 1px solid rgba(0, 183, 255, 0.5);
+    box-shadow: 0 0 10px rgba(0, 183, 255, 0.3),
+                inset 0 0 10px rgba(0, 183, 255, 0.1);
+  }
+  
+  .holographic-gradient {
+    background: linear-gradient(135deg, 
+      rgba(0, 183, 255, 0.1) 0%,
+      rgba(124, 58, 237, 0.1) 50%,
+      rgba(0, 183, 255, 0.1) 100%);
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+  
+  .glow-effect {
+    filter: drop-shadow(0 0 10px rgba(0, 183, 255, 0.6));
+  }
+}
